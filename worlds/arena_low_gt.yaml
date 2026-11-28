@@ -1,0 +1,3 @@
+resolution: 0.05
+origin: [-0.1, -0.1]
+# gt[satir=y, sutun=x], 1 = dolu; arena ici: 0 < x,y < 5.8500000000000005

@@ -1,0 +1,14 @@
+# Betikler Linux'ta calisir: Windows'tan yuklense de satir sonu LF kalsin
+*.sh    text eol=lf
+*.py    text eol=lf
+tools/ros2s text eol=lf
+*.urdf  text eol=lf
+*.world text eol=lf
+*.yaml  text eol=lf
+*.xml   text eol=lf
+*.spawn text eol=lf
+*.rviz  text eol=lf
+*.stl   binary
+*.npy   binary
+*.png   binary
+*.gif   binary

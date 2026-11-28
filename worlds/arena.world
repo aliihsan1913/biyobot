@@ -1,0 +1,472 @@
+<?xml version="1.0"?>
+<!-- tools/make_arena.py tarafindan uretildi (tohum 7). Elle duzenleme; script'i calistir. -->
+<sdf version="1.6">
+  <world name="biyobot_arena">
+    <physics type="ode">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>500</real_time_update_rate>
+    </physics>
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+    <model name="arena">
+      <static>true</static>
+      <link name="w0">
+        <pose>0.3250 1.3000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w1">
+        <pose>0.9750 0.6500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w2">
+        <pose>0.9750 3.2500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w3">
+        <pose>0.9750 4.5500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w4">
+        <pose>0.9750 5.2000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w5">
+        <pose>1.6250 1.9500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w6">
+        <pose>1.6250 2.6000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w7">
+        <pose>1.6250 3.9000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w8">
+        <pose>1.6250 4.5500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w9">
+        <pose>2.2750 2.6000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w10">
+        <pose>2.9250 2.6000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w11">
+        <pose>3.5750 1.3000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w12">
+        <pose>3.5750 2.6000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w13">
+        <pose>3.5750 5.2000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w14">
+        <pose>4.2250 1.3000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w15">
+        <pose>4.2250 1.9500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w16">
+        <pose>4.2250 4.5500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w17">
+        <pose>4.2250 5.2000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w18">
+        <pose>4.8750 0.6500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w19">
+        <pose>4.8750 1.3000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w20">
+        <pose>4.8750 1.9500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w21">
+        <pose>4.8750 2.6000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w22">
+        <pose>4.8750 3.9000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w23">
+        <pose>4.8750 4.5500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w24">
+        <pose>5.5250 3.2500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.7000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w25">
+        <pose>0.6500 0.3250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w26">
+        <pose>0.6500 1.6250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w27">
+        <pose>0.6500 2.2750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w28">
+        <pose>0.6500 3.5750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w29">
+        <pose>1.3000 0.9750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w30">
+        <pose>1.3000 1.6250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w31">
+        <pose>1.3000 5.5250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w32">
+        <pose>1.9500 0.9750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w33">
+        <pose>1.9500 1.6250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w34">
+        <pose>1.9500 3.5750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w35">
+        <pose>1.9500 4.2250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w36">
+        <pose>1.9500 4.8750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w37">
+        <pose>2.6000 4.8750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w38">
+        <pose>2.6000 5.5250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w39">
+        <pose>3.2500 0.3250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w40">
+        <pose>3.2500 1.6250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w41">
+        <pose>3.2500 4.8750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w42">
+        <pose>3.9000 2.2750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w43">
+        <pose>3.9000 3.5750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w44">
+        <pose>4.5500 3.5750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="w45">
+        <pose>5.2000 4.8750 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 0.7000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="outer0">
+        <pose>2.9250 0.0000 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>5.9000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.9000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="outer1">
+        <pose>2.9250 5.8500 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>5.9000 0.0500 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.9000 0.0500 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="outer2">
+        <pose>0.0000 2.9250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 5.9000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 5.9000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="outer3">
+        <pose>5.8500 2.9250 0.0750 0 0 0.0000</pose>
+        <collision name="c"><geometry><box><size>0.0500 5.9000 0.1500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0500 5.9000 0.1500</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+      <link name="rubble4_4">
+        <pose>3.1810 2.9198 0.0452 0 0 -0.0299</pose>
+        <collision name="c"><geometry><box><size>0.0881 0.0974 0.0904</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0881 0.0974 0.0904</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble8_5">
+        <pose>5.5732 3.8110 0.0338 0 0 0.2996</pose>
+        <collision name="c"><geometry><box><size>0.1910 0.1279 0.0676</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1910 0.1279 0.0676</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble7_7">
+        <pose>4.6541 4.9617 0.0380 0 0 -0.0220</pose>
+        <collision name="c"><geometry><box><size>0.1582 0.2075 0.0761</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1582 0.2075 0.0761</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble7_0">
+        <pose>5.1307 0.3980 0.0508 0 0 0.2218</pose>
+        <collision name="c"><geometry><box><size>0.0887 0.2408 0.1017</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0887 0.2408 0.1017</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble1_5">
+        <pose>1.0965 3.7988 0.0368 0 0 -0.3730</pose>
+        <collision name="c"><geometry><box><size>0.1089 0.1525 0.0736</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1089 0.1525 0.0736</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble4_2">
+        <pose>2.8218 1.3956 0.0722 0 0 -0.0256</pose>
+        <collision name="c"><geometry><box><size>0.1813 0.1412 0.1444</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1813 0.1412 0.1444</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble0_2">
+        <pose>0.3998 1.3661 0.0346 0 0 0.2264</pose>
+        <collision name="c"><geometry><box><size>0.2159 0.0821 0.0692</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2159 0.0821 0.0692</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble4_7">
+        <pose>2.8506 4.6367 0.0395 0 0 0.3262</pose>
+        <collision name="c"><geometry><box><size>0.2282 0.1234 0.0790</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2282 0.1234 0.0790</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble0_4">
+        <pose>0.5599 3.0253 0.0545 0 0 -0.1740</pose>
+        <collision name="c"><geometry><box><size>0.1301 0.2098 0.1090</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1301 0.2098 0.1090</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble7_4">
+        <pose>4.9963 3.1395 0.0563 0 0 -0.0418</pose>
+        <collision name="c"><geometry><box><size>0.1401 0.1710 0.1125</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1401 0.1710 0.1125</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble8_6">
+        <pose>5.3064 4.2282 0.0368 0 0 -0.3692</pose>
+        <collision name="c"><geometry><box><size>0.1627 0.2293 0.0737</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1627 0.2293 0.0737</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble7_6">
+        <pose>4.6538 4.1175 0.0367 0 0 0.2760</pose>
+        <collision name="c"><geometry><box><size>0.1577 0.1835 0.0735</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1577 0.1835 0.0735</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble3_8">
+        <pose>2.3603 5.7572 0.0550 0 0 0.0183</pose>
+        <collision name="c"><geometry><box><size>0.1354 0.1356 0.1100</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1354 0.1356 0.1100</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble2_7">
+        <pose>1.5043 5.0908 0.0319 0 0 -0.3087</pose>
+        <collision name="c"><geometry><box><size>0.0897 0.1683 0.0638</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0897 0.1683 0.0638</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble0_8">
+        <pose>0.0931 5.5588 0.0499 0 0 0.4125</pose>
+        <collision name="c"><geometry><box><size>0.1362 0.2092 0.0999</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1362 0.2092 0.0999</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble2_4">
+        <pose>1.7575 2.6996 0.0515 0 0 0.0333</pose>
+        <collision name="c"><geometry><box><size>0.1569 0.1493 0.1030</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1569 0.1493 0.1030</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble2_0">
+        <pose>1.8389 0.3000 0.0501 0 0 -0.2974</pose>
+        <collision name="c"><geometry><box><size>0.1723 0.2318 0.1003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1723 0.2318 0.1003</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble8_2">
+        <pose>5.2871 1.6758 0.0333 0 0 -0.2594</pose>
+        <collision name="c"><geometry><box><size>0.1242 0.0923 0.0666</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1242 0.0923 0.0666</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble5_6">
+        <pose>3.4679 4.4401 0.0597 0 0 0.2161</pose>
+        <collision name="c"><geometry><box><size>0.1063 0.1697 0.1194</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1063 0.1697 0.1194</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble5_8">
+        <pose>3.5712 5.3134 0.0479 0 0 0.4525</pose>
+        <collision name="c"><geometry><box><size>0.1173 0.1768 0.0958</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1173 0.1768 0.0958</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble4_0">
+        <pose>2.8337 0.0731 0.0453 0 0 0.0156</pose>
+        <collision name="c"><geometry><box><size>0.1534 0.0961 0.0905</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1534 0.0961 0.0905</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble3_1">
+        <pose>2.5304 1.0359 0.0506 0 0 -0.1620</pose>
+        <collision name="c"><geometry><box><size>0.0892 0.1422 0.1013</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0892 0.1422 0.1013</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble2_2">
+        <pose>1.3816 1.7705 0.0329 0 0 0.0123</pose>
+        <collision name="c"><geometry><box><size>0.1131 0.1861 0.0658</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1131 0.1861 0.0658</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble7_1">
+        <pose>4.9587 0.7636 0.0318 0 0 -0.2344</pose>
+        <collision name="c"><geometry><box><size>0.0978 0.1772 0.0636</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0978 0.1772 0.0636</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble4_3">
+        <pose>3.1472 2.4088 0.0604 0 0 0.3496</pose>
+        <collision name="c"><geometry><box><size>0.1556 0.2194 0.1208</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1556 0.2194 0.1208</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+      <link name="rubble6_5">
+        <pose>3.9725 3.4518 0.0615 0 0 0.0706</pose>
+        <collision name="c"><geometry><box><size>0.0949 0.2363 0.1230</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0949 0.2363 0.1230</size></box></geometry>
+          <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Wood</name></script></material></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

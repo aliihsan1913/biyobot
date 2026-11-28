@@ -1,0 +1,4 @@
+#!/bin/bash
+# Inceleme komutlari icin ros2 (super istemci: keşif sunucusundaki tum grafigi gorur).
+#   ros2s topic list     ros2s topic echo /biyobot_1/map --field info
+exec env -u ROS_DISCOVERY_SERVER FASTRTPS_DEFAULT_PROFILES_FILE="${BIYOBOT_WS:-$HOME/biyobot_ws}/config/super_client.xml" ros2 "$@"

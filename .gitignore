@@ -1,0 +1,16 @@
+# ROS / colcon derleme ciktilari
+build/
+install/
+log/
+# python onbellegi
+__pycache__/
+*.pyc
+# deney ciktilari: rosbag kayitlari ve veritabanlari
+evidence/**/bag/
+*.db3
+# simulasyon loglari, yerel ortam dosyalari
+logs/
+.env
+# 50 MB'tan buyuk dosyalar: .gitignore boyuta gore secemez, bulunanlar adiyla asagiya eklenir.
+# Bulmak icin:  find . -type f -size +50M -not -path './.git/*'
+# (ilk commit aninda boyle bir dosya yok)
